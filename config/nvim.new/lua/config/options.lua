@@ -17,6 +17,7 @@ opt.smartindent = true
 
 -- Display
 opt.cursorline = true
+opt.cursorcolumn = true
 opt.colorcolumn = "80"
 opt.signcolumn = "yes"
 opt.termguicolors = true
