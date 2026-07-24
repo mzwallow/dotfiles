@@ -9,6 +9,7 @@ zls = "0.16.0"
 opencode = "latest"
 claude = "latest"
 rust = "latest"
+pi = "latest"
 
 [env]
 

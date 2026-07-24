@@ -115,6 +115,9 @@ alias zshreload="source ~/.zshrc"
 alias ohmyzsh="$EDITOR ~/.oh-my-zsh"
 alias pac="sudo pacman"
 alias picotool="$HOME/Development/pico2w/picotool/build/picotool"
+if [ "$TERM" = "xterm-kitty" ]; then
+  alias ssh="kitty +kitten ssh"
+fi
 
 eval "$(starship init zsh)"
 
@@ -125,3 +128,7 @@ eval "$(starship init zsh)"
 eval "$(uv generate-shell-completion zsh)"
 eval "$(direnv hook zsh)"
 . "$HOME/.nix-profile/etc/profile.d/hm-session-vars.sh"
+
+
+# Added by Antigravity CLI installer
+export PATH="$HOME/.local/bin:$PATH"
