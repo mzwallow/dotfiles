@@ -2,7 +2,6 @@
 node = "lts"
 go = "latest"
 bun = "latest"
-gemini-cli = "latest"
 uv = "latest"
 zig = "0.16.0"
 zls = "0.16.0"
@@ -10,12 +9,14 @@ opencode = "latest"
 claude = "latest"
 rust = "latest"
 pi = "latest"
+gcloud = "latest"
 
 [env]
 
 [tasks]
 
 [settings]
+minimum_release_age = "1h"
 
 [plugins]
 zls = "https://github.com/mzwallow/mise-zls"
