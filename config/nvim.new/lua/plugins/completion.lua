@@ -39,13 +39,27 @@ return {
             -- make lazydev completions top priority (see `:h blink.cmp`)
             score_offset = 100,
           },
+          -- Drop non-member items tsc mixes into member completion after a `.`
+          -- (globals at sortText "15", ~-labels), keeping real type members first.
+          lsp = {
+            transform_items = function(ctx, items)
+              local before_keyword = ctx.line:sub(1, ctx.bounds.start_col - 1)
+              if before_keyword:sub(-1) ~= '.' then return items end
+              return vim.tbl_filter(function(item)
+                return item.sortText ~= '15' and not vim.startswith(item.label, '~')
+              end, items)
+            end,
+          },
           sshconfig = {
             name = "SshConfig",
             module = "blink-cmp-sshconfig",
           },
         },
       },
-      fuzzy = { implementation = "prefer_rust_with_warning" },
+      fuzzy = {
+        implementation = "prefer_rust_with_warning",
+        sorts = { 'score', 'kind', 'sort_text' },
+      },
       signature = { enabled = true },
       cmdline = {
         enabled = true,

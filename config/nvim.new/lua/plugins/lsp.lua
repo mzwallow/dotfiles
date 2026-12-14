@@ -4,16 +4,16 @@ local lsp = {
   "gopls",
   "rust_analyzer",
   "ty", -- python
+  "elmls",
   "html-lsp",
   "cssls",
-  "typescript-language-server",
+  "tsc",
   "svelte-language-server",
   "jsonls",
   "yamlls",
   "tombi",
   "lemminx", -- xml
   "bashls",
-  "hyprls",
 }
 local tools = {
   "stylua",
@@ -23,6 +23,7 @@ local tools = {
   "nixfmt",
   "golangci-lint",
   "ruff", -- python
+  "elm-format",
   "htmlhint",
   "eslint_d",
   "oxlint",

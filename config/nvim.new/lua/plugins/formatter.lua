@@ -14,6 +14,7 @@ return {
         go = { "golangci-lint", timeout_ms = 1500 },
         rust = { "rustfmt" },
         python = { "ruff" },
+        elm = { "elm_format" },
         nix = { "nixfmt" },
         html = { "prettierd" },
         css = { "prettierd" },

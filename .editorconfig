@@ -34,3 +34,8 @@ indent_size = 2
 [{hyprland,hyprpaper}.conf]
 indent_style = tab
 indent_size = 4
+
+[*.elm]
+indent_style = space
+indent_size = 4
+max_line_length = 80

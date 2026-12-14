@@ -5,11 +5,10 @@ bun = "latest"
 uv = "latest"
 zig = "0.16.0"
 zls = "0.16.0"
-opencode = "latest"
 claude = "latest"
 rust = "latest"
-pi = "latest"
 gcloud = "latest"
+elm = { version = "0.19", bin = "elm" }
 
 [env]
 

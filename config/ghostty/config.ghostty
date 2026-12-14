@@ -1,0 +1,23 @@
+# Font spec (2026-10-30)
+#   Sans  TH/EN/DEFAULT : Google Sans  -> window-title-font-family (only Sans slot in Ghostty)
+#   Serif TH            : Google Sans  -> no Ghostty key (terminal has no serif setting;
+#   Serif EN/DEFAULT    : Noto Serif      GUI/document apps use fontconfig, not Ghostty)
+#   Mono  EN/DEFAULT    : DepartureMono Nerd Font Mono (cell-aligned Nerd variant)
+# Mono  TH            : Tlwg Typo (monospace, full Thai block U+0E00-U+0E7F)
+# Mono  ZH            : LXGW WenKai Mono TC via font-codepoint-map (wide blocks
+#                       below; ~74% of U+4E00-U+9FFF / less in extensions)
+# Mono  ZH fallback   : Noto Sans Mono CJK TC (font-family tail; catches
+#   glyphs LXGW lacks if Ghostty falls through on missing glyphs)
+#
+# Proportional fonts (Google Sans, Noto Serif) are deliberately NOT in
+# font-family: terminal cells must be monospace or the grid breaks.
+
+font-family = "DepartureMono Nerd Font Mono"
+font-family = "Tlwg Typo"
+font-family = "Noto Sans Mono CJK TC"
+font-codepoint-map = U+0E00-U+0E7F=Tlwg Typo
+font-codepoint-map = U+2E80-U+303F,U+3105-U+312F,U+3190-U+31EF,U+3200-U+33FF,U+3400-U+4DBF,U+4E00-U+9FFF,U+F900-U+FAFF,U+FE30-U+FE6F,U+FF00-U+FF65=LXGW WenKai Mono TC
+window-title-font-family = "Google Sans"
+shell-integration-features = ssh-env,ssh-terminfo
+
+theme = Flexoki Dark
