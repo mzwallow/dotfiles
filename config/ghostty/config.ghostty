@@ -14,6 +14,7 @@
 
 font-family = "DepartureMono Nerd Font Mono"
 font-family = "Tlwg Typo"
+font-family = "Adwaita Mono"
 font-family = "Noto Sans Mono CJK TC"
 font-codepoint-map = U+0E00-U+0E7F=Tlwg Typo
 font-codepoint-map = U+2E80-U+303F,U+3105-U+312F,U+3190-U+31EF,U+3200-U+33FF,U+3400-U+4DBF,U+4E00-U+9FFF,U+F900-U+FAFF,U+FE30-U+FE6F,U+FF00-U+FF65=LXGW WenKai Mono TC
